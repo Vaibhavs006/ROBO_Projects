@@ -1,0 +1,18 @@
+# Python bytecode and virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Arduino and PlatformIO build output
+.pio/
+build/
+*.elf
+*.hex.bak
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
