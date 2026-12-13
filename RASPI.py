@@ -2,7 +2,6 @@
 
 import argparse, sys, time, serial, threading
 
-import RPi.GPIO as GPIO
 
 class BTS7960Controller:
     def __init__(self, port: str = "/dev/ttyUSB0", baudrate: int = 115200, timeout: float = 1.0):
